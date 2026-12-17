@@ -1,36 +1,114 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🧪 Unit Testing
 
-## Getting Started
+A practical project for exploring and implementing unit testing in modern React and Next.js applications using Jest and React Testing Library.
 
-First, run the development server:
+The project provides a testing environment built with TypeScript, Jest, and Testing Library, with support for test execution, watch mode, and code coverage reporting.
 
-```bash
+🚀 Tech Stack
+Technology	Purpose
+Next.js 16	React framework
+React 19	UI library
+TypeScript	Static typing
+Jest 30	Testing framework
+React Testing Library	Component testing
+jest-dom	DOM assertions
+user-event	User interaction simulation
+jsdom	Browser-like testing environment
+ESLint	Code quality
+⚙️ Getting Started
+Prerequisites
+Node.js
+npm
+Installation
+
+Clone the repository:
+
+bash
+git clone https://github.com/toopeyou/unit-testing.git
+cd unit-testing
+
+
+Install dependencies:
+
+bash
+npm install
+
+
+Start the development server:
+
+bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open http://localhost:3000 in your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🧪 Running Tests
 
-## Learn More
+Run all tests:
 
-To learn more about Next.js, take a look at the following resources:
+bash
+npm test
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Run tests in watch mode:
 
-## Deploy on Vercel
+bash
+npm run test:watch
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Generate a test coverage report:
+
+bash
+npm run test:coverage
+
+
+Run tests in CI mode:
+
+bash
+npm run test:ci
+
+📜 Available Scripts
+Command	Description
+npm run dev	Start development server
+npm run build	Build the application
+npm start	Start production server
+npm run lint	Run ESLint
+npm test	Run all tests
+npm run test:watch	Watch mode
+npm run test:coverage	Generate coverage report
+npm run test:ci	Run tests in CI mode
+🎯 Testing Approach
+
+This project uses Jest and React Testing Library to provide a foundation for testing React applications.
+
+The testing environment supports:
+
+Unit Testing — testing individual functions and isolated logic.
+Component Testing — verifying React component rendering and behavior.
+User Interaction Testing — simulating real user actions with user-event.
+DOM Testing — checking rendered elements and their states with jest-dom.
+Code Coverage — measuring how much of the code is covered by tests.
+CI Testing — executing tests in continuous integration environments.
+🛠️ Development Tools
+Jest — test runner and assertion framework.
+React Testing Library — testing components from the user's perspective.
+jest-dom — additional DOM matchers.
+user-event — realistic user interaction simulation.
+jsdom — simulated browser environment.
+ESLint — static code analysis.
+📌 Project Goals
+
+The main goal is to explore modern frontend testing practices and establish a reliable foundation for testing React and Next.js applications.
+
+Areas of focus:
+
+Writing maintainable and reliable tests.
+Testing React components.
+Verifying user interactions.
+Testing application logic.
+Working with mocks and asynchronous operations.
+Understanding test coverage.
+Following testing best practices.
+📄 License
+
+No license specified.
